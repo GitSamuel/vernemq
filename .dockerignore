@@ -1,0 +1,10 @@
+_build
+.git
+.github
+*.beam
+.eunit
+apps/*/.eunit
+apps/*/ebin
+test_results
+*.log
+docs/_build
