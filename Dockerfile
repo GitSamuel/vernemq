@@ -1,4 +1,4 @@
-FROM erlang:26.2-bookworm AS builder
+FROM erlang:26.2-slim AS builder
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
         build-essential git libsnappy-dev libssl-dev cmake \
